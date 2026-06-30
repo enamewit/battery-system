@@ -1,0 +1,25 @@
+# 前端依赖
+battery-health-web/node_modules/
+battery-health-web/dist/
+
+# 后端构建
+battery/target/
+battery/.mvn/
+
+# 测试数据
+battery-health-web/test_data/
+
+# 大文件
+battery-health-web/NASA_Battery_Dataset.zip
+
+# 临时文件
+Untitled-1.txt
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
